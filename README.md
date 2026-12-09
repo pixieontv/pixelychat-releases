@@ -6,7 +6,7 @@
 
 ### Less juggling. More streaming.
 
-Chat, TTS, translation, alerts, widgets, rewards, chat games, a bot and a talking Companion, all in one app.<br>
+Chat, TTS, translation, alerts, widgets, rewards, chat games, song requests, a bot and a talking Companion, all in one app.<br>
 Twitch, YouTube, Kick and TikTok in one feed. **Free forever.**
 
 [![Latest release](https://img.shields.io/github/v/release/pixieontv/pixelychat-releases?label=latest%20release&color=9146FF)](https://github.com/pixieontv/pixelychat-releases/releases/latest)
@@ -32,9 +32,9 @@ Twitch, YouTube, Kick and TikTok in one feed. **Free forever.**
 |---|---|---|
 | <img src="https://img.shields.io/badge/-Windows-0078D6?logo=windows&logoColor=white" alt="Windows"> | **[Microsoft Store](https://apps.microsoft.com/detail/9MX361W4VSFS)** (recommended)<br>or the `.exe` installer from [Releases](https://github.com/pixieontv/pixelychat-releases/releases/latest) | The Store version updates automatically and shows no SmartScreen warning. If the `.exe` shows one, click **More info → Run anyway**. |
 | <img src="https://img.shields.io/badge/-macOS-000000?logo=apple&logoColor=white" alt="macOS"> | Universal `.dmg` from [Releases](https://github.com/pixieontv/pixelychat-releases/releases/latest) | One download for Intel and Apple Silicon. If macOS blocks the first launch, open **System Settings → Privacy & Security** and choose **Open Anyway**. |
-| <img src="https://img.shields.io/badge/-Linux-FCC624?logo=linux&logoColor=black" alt="Linux"> | `.deb` or `.rpm` from [Releases](https://github.com/pixieontv/pixelychat-releases/releases/latest) | `.deb` for Ubuntu, Debian and friends, `.rpm` for Fedora and RHEL. Both come for x86_64 and ARM64. |
+| <img src="https://img.shields.io/badge/-Linux-FCC624?logo=linux&logoColor=black" alt="Linux"> | `.deb`, `.rpm` or `.pkg.tar.zst` from [Releases](https://github.com/pixieontv/pixelychat-releases/releases/latest) | `.deb` for Ubuntu, Debian and friends, `.rpm` for Fedora and RHEL, both for x86_64 and ARM64. `.pkg.tar.zst` for CachyOS, Arch and other Arch-based distributions (x86_64): install or update it with `sudo pacman -U`. |
 
-No payment, no account, no ads. Every feature is free and stays free.
+No payment, no account, no subscription. Every feature is free and stays free.
 
 ---
 
@@ -68,16 +68,17 @@ Keep up with Twitch, YouTube, Kick and TikTok in one feed. Read, listen, transla
 <td width="50%" valign="top">
 <img src="screenshots/tts-spoken-names.webp" alt="Text-to-Speech Spoken Names list" width="100%">
 
-**Text-to-Speech & Spoken Names**<br>Chat read aloud in natural voices, calling viewers by the names you choose, with ignore lists and spam/raid protection.
+**Text-to-Speech & Spoken Names**<br>Chat read aloud in free local or cloud voices, calling viewers by the names you choose, with ignore lists and spam/raid protection.
 </td>
 </tr>
 </table>
 
 - **Unified chat** for all four platforms, with filters and sending to any platform
+- **Two YouTube broadcasts, one chat** — stream horizontal and vertical as separate YouTube broadcasts, and both chats land in one feed
 - **Moderation** — delete messages and block or time out users from the unified chat
-- **Live translation** with the original text kept alongside
-- **Text-to-speech** with Spoken Names, no repeated names on follow-up messages, an "only read chat messages" option and cleanup of emotes, links and symbols
-- **Chat Dock** with live viewer numbers and advanced filters
+- **Live translation** with the original text kept alongside, plus optional Celsius/Fahrenheit conversion for your own view
+- **Text-to-speech** with free local voices that run on your PC, cloud voices or both, Spoken Names, a voice of their own for your regulars, no repeated names on follow-up messages and cleanup of emotes, links and symbols
+- **Chat Dock** with live viewer numbers, advanced filters and your own username and event colors
 - **External emotes** from 7TV, BTTV and FrankerFaceZ next to native emotes
 
 <sub>02 / ON STREAM</sub>
@@ -135,11 +136,26 @@ Bring your chat, alerts and widgets into OBS or Streamlabs. Set the look once. C
 **Stream Deck & Streamer.bot**<br>Start Action Widgets from Stream Deck keys, and run Streamer.bot actions on stream events.
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<img src="screenshots/donations.webp" alt="Donations setup with Streamlabs, StreamElements and Ko-fi" width="100%">
+
+**Donations**<br>Tips from Streamlabs, StreamElements and Ko-fi get an alert on stream, show up in chat and can count toward your goal.
+</td>
+<td width="50%" valign="top">
+<img src="screenshots/obs-effects.webp" alt="OBS Effects: deep fried, pixelated, upside down and negative camera effects" width="100%">
+
+**OBS Effects**<br>Let a reward deep-fry, pixelate or flip your camera in OBS. Your camera goes back when the timer ends.
+</td>
+</tr>
 </table>
 
 - **Chat overlay** with message duration, so messages can fade out after a set time
-- **Alerts & Stream Scene** with themes, sounds and your own media
+- **Alerts & Stream Scene** with themes, sounds, your own media and a timing of its own for each alert
+- **Donation alerts** from Streamlabs, StreamElements and Ko-fi, plus Twitch Charity alerts and a Charity Goal
 - **Stream widgets** — goals (including "This Stream"), viewer count, latest follower, top supporters, announcements, Now Playing, Counter and Live Credits
+- **OBS Effects** — six camera effects for rewards, using filters built into OBS Studio 28 or newer
+- **Overlays on a second PC** — running OBS on another computer? Overlays and docks load over your home network
 - **Break screens** — Starting Soon, Be Right Back and Stream Ending with music and clips from your own Twitch channel
 - **Media Player** — play your own sounds, images and videos from the Dashboard, a hotkey, a chat command or a reward
 - **Discord Live Sharing** — one Discord post with links to every platform you're live on, or an automatic go-live post
@@ -148,7 +164,7 @@ Bring your chat, alerts and widgets into OBS or Streamlabs. Set the look once. C
 
 ### Give chat a part in the show.
 
-Turn viewers into participants with chat games, rewards, live polls, wheel spins and a queue for your next community game.
+Turn viewers into participants with chat games, song requests, rewards, live polls, wheel spins and a queue for your next community game.
 
 <table>
 <tr>
@@ -199,11 +215,26 @@ Turn viewers into participants with chat games, rewards, live polls, wheel spins
 **Duels**<br>!fight challenges anyone in chat, even on another platform. Wins, streaks and rivalries are kept.
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<img src="screenshots/song-requests.webp" alt="The Song Requests queue on stream, with a request from chat" width="100%">
+
+**Song Requests**<br>Viewers queue songs with !songrequest, channel points or Power-Ups. Songs that can't be found are refused and the points go back.
+</td>
+<td width="50%" valign="top">
+<img src="screenshots/raid-out.webp" alt="Raid Out with live favorites, followed channels and suggestions" width="100%">
+
+**Raid Out**<br>On Twitch, see who's live right now: your favorites, the channels you follow and good matches. Pick one, hit the rocket, done.
+</td>
+</tr>
 </table>
 
-- **Chat games** — Boss Fight, Trapdoor, Word Mix and Duels, played from chat on all four platforms and started from the Dashboard, a chat command or a reward, with statistics, leaderboards and an option to fill your Be Right Back screen
+- **Chat games** — Boss Fight, Trapdoor, Word Mix, Duels and Trivia, played from chat on all four platforms and started from the Dashboard, a chat command or a reward, with statistics, leaderboards and an option to fill your Be Right Back screen
+- **Trivia** — four answers, typed as A, B, C or D in any chat. Use the included question packs or make your own
+- **Song Requests** — played on Spotify or in your own player, with a live queue on stream and limits for song length, queue size and explicit songs
+- **Raid Out** — find the perfect Twitch raid from the Dashboard, the Action Dock in OBS or Pilot
 - **Action Widgets** — Poll, Spin Wheel, Game Queue, Countdown, Stopwatch, Hype, Visual Shoutout, Starting Soon, Be Right Back, Stream Ending and Media Player, with separate horizontal and vertical positions
-- **Custom rewards** for Twitch/Kick Channel Points and TikTok gifts, from bundled presets or your own media
+- **Custom rewards** for Twitch/Kick Channel Points and TikTok gifts, from bundled presets or your own media, with refunds for Twitch and Kick right from PixelyChat
 - **Media library** for your own sounds, images and videos
 
 <sub>04 / SIDEKICKS</sub>
@@ -251,10 +282,11 @@ Let your bot handle commands and greetings. Add AI replies or a voiced Companion
 </tr>
 </table>
 
-- **Chat bot** with built-in commands like !so, !8ball, !title, !song, !lurk and !watchtime, plus your own commands, access levels, cooldowns, greetings, shoutouts and raid replies
+- **Chat bot** with built-in commands like !so, !8ball, !title, !song, !lurk and !watchtime, plus your own commands, access levels, cooldowns, greetings, shoutouts, raid replies and Auto Messages (YouTube included)
+- **Bot moderation** — Block Spam and your own Banned Words list, with a warning first if you like, then delete, time out or ban
 - **AI Chat** with built-in or custom personalities; hosted AI replies are included
 - **Companion** shares its personality with AI Chat and can be talked to with a hotkey
-- **On-Screen Chat** for one-monitor streamers, with live viewer numbers, custom colors and filters
+- **On-Screen Chat** for one-monitor streamers, in four styles (Minimal, Bubbles, Cards and Panel), with live viewer numbers, your own colors and filters
 
 <sub>05 / PILOT</sub>
 
@@ -262,7 +294,7 @@ Let your bot handle commands and greetings. Add AI replies or a voiced Companion
 
 <img src="screenshots/pilot.webp" alt="PixelyChat Pilot on two phones showing chat and Action Widgets" width="100%">
 
-Turn your phone or tablet into a stream control deck. Read chat and moderate, start Action Widgets and see their live status, update your title and category, and control OBS, all from your mobile browser. Your phone only needs to be on the same Wi-Fi as the computer running PixelyChat. No extra app, no special hardware. [Meet Pilot →](https://www.pixelychat.com/news/pilot.html)
+Turn your phone or tablet into a stream control deck. Read chat and moderate, start Action Widgets and see their live status, update your title and category, pick a raid and control OBS, all from your mobile browser. Your phone only needs to be on the same Wi-Fi as the computer running PixelyChat. No extra app, no special hardware. [Meet Pilot →](https://www.pixelychat.com/news/pilot.html)
 
 <sub>MAKE IT YOURS</sub>
 
@@ -297,7 +329,7 @@ Yes. Every feature is free and stays free. <a href="https://streamelements.com/p
 <details>
 <summary><b>How do you make money if it's free?</b></summary>
 <br>
-This is a personal project, not a company. It's supported by <a href="https://streamelements.com/pixieontv/tip">donations</a> and by <a href="https://www.pixelychat.com/sponsors.html">sponsors</a>, companies that support development and are shown on the website. No ads in the app, no selling data, and sponsors have no say over the roadmap. Everything the app does today stays free.
+This is a personal project, not a company. It's supported by <a href="https://streamelements.com/pixieontv/tip">donations</a> and by <a href="https://www.pixelychat.com/sponsors.html">sponsors</a>, companies that support development and are shown on the website. No selling data, and sponsors have no say over the roadmap. Everything the app does today stays free.
 </details>
 
 <details>
@@ -345,7 +377,13 @@ Yes. Map a Twitch/Kick Channel Point redemption or a specific TikTok gift to its
 <details>
 <summary><b>Can my viewers play games on stream?</b></summary>
 <br>
-Yes. Turn on Games and viewers play Boss Fight, Trapdoor, Word Mix and Duels right from chat, on Twitch, YouTube, Kick and TikTok together. Start a game from the Dashboard, a chat command, a Channel Point reward or a TikTok gift, or let one run on your Be Right Back screen. Wins and scores are saved, and leaderboards can be shown on stream.
+Yes. Turn on Games and viewers play Boss Fight, Trapdoor, Word Mix, Duels and Trivia right from chat, on Twitch, YouTube, Kick and TikTok together. Start a game from the Dashboard, a chat command, a Channel Point reward or a TikTok gift, or let one run on your Be Right Back screen. Wins and scores are saved, and leaderboards can be shown on stream.
+</details>
+
+<details>
+<summary><b>Can viewers request songs?</b></summary>
+<br>
+Yes. Viewers type !songrequest with the artist and title or a Spotify link, or use a Channel Point reward or a Power-Up. PixelyChat finds the song on Spotify (Premium needed) and shows the queue on stream. Requests that can't be played are refused, and reward points go back automatically. You can rename the commands, for example to !sr.
 </details>
 
 <details>
@@ -355,15 +393,15 @@ Companion is PixelyChat's optional on-stream AI co-host. It shares the personali
 </details>
 
 <details>
-<summary><b>Does PixelyChat work with Stream Deck, Streamer.bot and Discord?</b></summary>
+<summary><b>Does PixelyChat work with Stream Deck, Streamer.bot, Discord and donation services?</b></summary>
 <br>
-Yes. The PixelyChat plugin for Elgato Stream Deck starts and stops your Action Widgets with one key. Streamer.bot can run your own actions when stream events happen in PixelyChat. Discord Live Sharing posts one announcement with all your live links. All of them are set up under Setup → Integrations.
+Yes. The PixelyChat plugin for Elgato Stream Deck starts and stops your Action Widgets with one key. Streamer.bot can run your own actions when stream events happen in PixelyChat. Discord Live Sharing posts one announcement with all your live links. Tips from Streamlabs, StreamElements and Ko-fi show up as alerts and in chat. All of them are set up under Setup → Integrations.
 </details>
 
 <details>
 <summary><b>Does it moderate my chat?</b></summary>
 <br>
-Yes. You can delete messages and block or time out users directly from the unified chat. You can still use your platform's own tools or bots like Nightbot, StreamElements or Streamer.bot alongside it.
+Yes. You can delete messages and block or time out users directly from the unified chat, and the bot can remove spam and your own banned words. You can still use your platform's own tools or bots like Nightbot, StreamElements or Streamer.bot alongside it.
 </details>
 
 ---
